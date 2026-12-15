@@ -4,8 +4,8 @@ set -euo pipefail
 FLAVOR="${1:-}"
 DRY_RUN="${2:-}"
 
-if [[ "${FLAVOR}" != "xfce" && "${FLAVOR}" != "gnome" ]]; then
-    echo "Uso: $0 <xfce|gnome> [--dry-run]"
+if [[ "${FLAVOR}" != "xfce" ]]; then
+    echo "Uso: $0 <xfce> [--dry-run]"
     exit 1
 fi
 
