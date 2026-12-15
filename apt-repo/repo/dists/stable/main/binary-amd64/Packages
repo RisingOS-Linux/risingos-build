@@ -76,3 +76,40 @@ Description: RisingBiz - gestión de clientes, productos, ventas e insumos
  Aplicación web de gestión (MVC, PHP + SQLite) para pequeños negocios.
  Parte del ecosistema RisingOS.
 
+Package: risingos-branding
+Version: 1.1.0
+Architecture: all
+Maintainer: Rising Arrow <noreply@rising-arrow.com>
+Installed-Size: 12
+Depends: base-files
+Filename: pool/main/risingos-branding_1.1.0_all.deb
+Size: 1548
+MD5sum: e64b3b35373e00d5ae0d78fdf2087671
+SHA1: ac359e5450b2e52ad3a4698ac4b1dac9c8dfa10c
+SHA256: 61d0ce1f5d7593352b2b6ea6f81139d859fa3d81030b134745e485dbba85520d
+Section: misc
+Priority: optional
+Homepage: https://rising-arrow.com/risingos
+Description: Identidad de RisingOS (os-release) protegida de base-files
+ Instala la identidad de RisingOS en /usr/lib/os-release y desvia con
+ dpkg-divert el archivo de Debian, de modo que las actualizaciones del
+ paquete base-files no vuelvan a declarar al sistema como Debian.
+
+Package: risingos-icon-theme
+Version: 1.0.0
+Architecture: all
+Maintainer: Rising Arrow <noreply@rising-arrow.com>
+Installed-Size: 86176
+Filename: pool/main/risingos-icon-theme_1.0.0_all.deb
+Size: 5708216
+MD5sum: ada5d5f931224b9b01a4003dc75c31ff
+SHA1: 13b5277ec31bd272f06d5d0d34ec64cb5f61b267
+SHA256: e3ea90529ca74d5c6c249bdb0a00f149099c5b51c896d33aedb6d0ffc66f044a
+Section: x11
+Priority: optional
+Homepage: https://rising-arrow.com/risingos
+Description: Tema de iconos de RisingOS (naranja y naranja oscuro)
+ Iconos de RisingOS. Incluye el logo liviano de la distribucion
+ (distributor-logo) que usa el boton del menu de aplicaciones, en reemplazo
+ del SVG pesado que traba Whisker Menu en la ISO 1.1 original.
+
