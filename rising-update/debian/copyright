@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: rising-update
 Upstream-Contact: Francisco Galaso <franciscogalaso@rising-arrow.com>
-Source: https://github.com/RisingOS-Linux
+Source: https://github.com/RisingOS-Linux/rising-update
 
 Files: *
 Copyright: 2026 Francisco Galaso / Rising Arrow
