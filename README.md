@@ -81,7 +81,7 @@ Los `.deb` que viven en `config/packages-chroot-flavors/<flavor>/` se enlazan so
 | Aplicación | Descripción |
 |---|---|
 | Rising Welcome | Asistente de bienvenida, distingue modo live de sistema instalado |
-| Rising IA | Asistente de instalación de aplicaciones |
+| Rising IA | Instalador y lanzador de IA local |
 | Rising Update | Actualizador con icono en la bandeja del sistema |
 | RisingBiz | Gestión de negocio: clientes, productos, ventas e insumos |
 | Rising Today | Tablero personal con reloj, clima, agenda, tareas, correo y notas |
@@ -106,7 +106,7 @@ Huella de la clave de firma: `0D63 7544 D88A 900D 93A4 45D2 5E8D 42A8 95F5 943D`
 
 ## Licencias
 
-Cada componente declara su propia licencia. RisingBiz y Rising Today se publican bajo **GPL-3.0-or-later** (ver el archivo `LICENSE` de cada uno). Los paquetes que vienen de Debian conservan sus licencias originales, que se pueden consultar en `/usr/share/doc/<paquete>/copyright` de un sistema instalado.
+Las aplicaciones propias de RisingOS (Rising Welcome, Rising IA, Rising Update, RisingBiz y Rising Today) se publican bajo **GPL-3.0-or-later**; cada una incluye su archivo `LICENSE`. Los paquetes que vienen de Debian conservan sus licencias originales, que se pueden consultar en `/usr/share/doc/<paquete>/copyright` de un sistema instalado.
 
 ## Reportar problemas
 
@@ -133,4 +133,4 @@ The result is `RisingOS-amd64.hybrid.iso`, bootable from optical media and USB. 
 
 **Flavors:** currently `xfce` (released). The build system is organized per flavor so others can be added later.
 
-**Licenses:** each component declares its own. RisingBiz and Rising Today are GPL-3.0-or-later; Debian packages keep their original licenses.
+**Licenses:** RisingOS' in-house applications (Rising Welcome, Rising IA, Rising Update, RisingBiz and Rising Today) are GPL-3.0-or-later; Debian packages keep their original licenses.
