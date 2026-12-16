@@ -4,3 +4,6 @@
 [submodule "rising-ia"]
 	path = rising-ia
 	url = https://github.com/RisingOS-Linux/rising-ia.git
+[submodule "rising-welcome"]
+	path = rising-welcome
+	url = https://github.com/RisingOS-Linux/rising-welcome.git
