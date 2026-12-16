@@ -7,3 +7,6 @@
 [submodule "rising-welcome"]
 	path = rising-welcome
 	url = https://github.com/RisingOS-Linux/rising-welcome.git
+[submodule "rising-update"]
+	path = rising-update
+	url = https://github.com/RisingOS-Linux/rising-update.git
