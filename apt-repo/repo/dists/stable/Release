@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Thu, 17 Dec 2026 03:49:18 +0000
+Date: Thu, 17 Dec 2026 20:58:37 +0000
 Description: Repositorio oficial de RisingOS - Rising Arrow
 Label: RisingOS
 Origin: RisingOS
 Suite: stable
 MD5Sum:
- 26ed3b0f6ef4afc25750ceccbcfb8f2a              200 Release
- 3f2bcc309a02e6db08bdacf41c66d4c3             4746 main/binary-amd64/Packages
- 33e798c979455b28189f561f5546d73c             2145 main/binary-amd64/Packages.gz
+ 7da03e73878ab7dc65c3b7feb2188e0e              200 Release
+ efd5f9cfcf5cc4a314a4a1178f0f2c82             4746 main/binary-amd64/Packages
+ 69b126d5aea359222d772ddab26d6e0c             2146 main/binary-amd64/Packages.gz
 SHA1:
- 2a111b7d218f60ea3acb94a557dbcaee172ef599              200 Release
- 875c30968f2bd466c39be415afe77e9ceececc31             4746 main/binary-amd64/Packages
- 7f2ed834a625a7508fadba5a0327167462030213             2145 main/binary-amd64/Packages.gz
+ b5ea57e50c11b2aee3f7e89e035bf3e418b04438              200 Release
+ 5da1f90d848fdde194ca7f6ee199e47f520dc548             4746 main/binary-amd64/Packages
+ e9e00f79648ef11fbabb5426245822c570caa7d9             2146 main/binary-amd64/Packages.gz
 SHA256:
- f64df3d2527989538ca570bb933dae216133faae0c1bb2604330b0084260e648              200 Release
- 9e0ef58cb9df9b8afbe58b173d8750f1648970486e216b0ffdc23ca76875b213             4746 main/binary-amd64/Packages
- ed28061230175564c92c02b3942830378a7070d9cc9988befcb38830dcbad0ad             2145 main/binary-amd64/Packages.gz
+ a1e5ac11aa249fd06bc03a192b3f3f005353c0a7dabd50aaad85d072115ab987              200 Release
+ 3e6477d33b5c4a6bafeca056f0a5c6251e5c403ae98b174b14b532a633c2550c             4746 main/binary-amd64/Packages
+ 1bebe111cd13c6ea447a10a355a9bcfbc8d07bba10f96bf2ef76087ea2278598             2146 main/binary-amd64/Packages.gz
 SHA512:
- 238e97f912966dfe0c9491e2559681ff76e7c5c383b7e65ebb5df3ccf9e0d33937126775691bfae98cd42bd2774d42bd1fb4d3c3c92a4d443119ff1e5c00cb52              200 Release
- 7041bbd1a262a501db5293ca1bcd6dceb72b5d1fe7281195f68dd4cc191891c1d5c707f5636ec5e1db2845e502b97cfd2dcfbe78512fe78c2f61d74cda6d4d91             4746 main/binary-amd64/Packages
- e9d6fe76f3b844367ab44bc7f340ba6be329f31ee0a190d0c197de51e29955e417d04b6e0051c8f2254252d5feb8c9e65a8be7418fd76cd16a004f3b7006593d             2145 main/binary-amd64/Packages.gz
+ 38cc7f9f8b48654b9c704a6b008772a893b0d70d4cdf576724fbc26012ebbf42ea7e91ef4b674e15cfb345855531afd8cd0c66fd4c8347ef8c70b055b0a9eb11              200 Release
+ 45558176bce834b9efff924ff0506c33855865ef36ea202058367727693ba901cb235a44e060d6d787151ae5de3c9965e71199b68305a96893d316abf24dc7f0             4746 main/binary-amd64/Packages
+ baee4d1f1169fbe4786e23c0069045c3a04fd06ba0e5629784ee56def5290bd57651de23e5bf1bc3c95c838ea9d3ba887fa588d7faf60b83922559da356d2cfe             2146 main/binary-amd64/Packages.gz
