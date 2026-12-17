@@ -2,7 +2,7 @@
 
 Sistema de construcción de **RisingOS**, una distribución Linux basada en Debian 13 (Trixie), creada por [Rising Arrow](https://rising-arrow.com) para la comunidad de software libre hispanohablante y latinoamericana.
 
-Este repositorio contiene todo lo necesario para generar la ISO: la configuración de `live-build`, las listas de paquetes por *flavor*, los hooks de personalización, el repositorio APT de RisingOS y el código fuente de las aplicaciones propias.
+Este repositorio contiene todo lo necesario para generar la ISO: la configuración de `live-build`, las listas de paquetes por *flavor*, los hooks de personalización, el repositorio APT de RisingOS y, como submódulos, las aplicaciones propias.
 
 - Sitio: <https://rising-arrow.com/risingos>
 - Descargas (ISO): <https://sourceforge.net/projects/risingos-linux/>
@@ -24,7 +24,7 @@ Las versiones con las que se construye hoy la ISO son `live-build 1:20250505+deb
 
 ## Cómo construir la ISO
 
-Cloná el repositorio **con submódulos** (Rising Today vive en su propio repositorio):
+Cloná el repositorio **con submódulos** (las aplicaciones propias viven en sus propios repositorios):
 
 ```bash
 git clone --recurse-submodules https://github.com/RisingOS-Linux/risingos-build.git
@@ -65,12 +65,16 @@ config/
   hooks/flavors/<flavor>/ # hooks de personalización por flavor
   includes.chroot/        # archivos que se copian tal cual al sistema
 apt-repo/                 # copia del repositorio APT de RisingOS
-rising-ia/                # aplicación Rising IA
-rising-update/            # aplicación Rising Update
-rising-welcome/           # asistente de bienvenida Rising Welcome
-risingbiz/                # RisingBiz, gestión de negocio
-rising-today/             # Rising Today (submódulo, repositorio propio)
+rising-ia/                # submódulo: Rising IA
+rising-update/            # submódulo: Rising Update
+rising-welcome/           # submódulo: Rising Welcome
+risingbiz/                # submódulo: RisingBiz
+rising-today/             # submódulo: Rising Today
 ```
+
+### Aplicaciones como submódulos
+
+Cada aplicación propia vive en su propio repositorio y se enlaza acá como submódulo de Git. Para trabajar en una de ellas, hacé los cambios dentro de su carpeta (es un repositorio independiente), subilos allí y después actualizá el puntero en este repositorio con un commit.
 
 ### Paquetes propios y flavors
 
@@ -80,13 +84,13 @@ Los `.deb` que viven en `config/packages-chroot-flavors/<flavor>/` se enlazan so
 
 | Aplicación | Descripción |
 |---|---|
-| Rising Welcome | Asistente de bienvenida, distingue modo live de sistema instalado |
-| Rising IA | Instalador y lanzador de IA local |
-| Rising Update | Actualizador con icono en la bandeja del sistema |
-| RisingBiz | Gestión de negocio: clientes, productos, ventas e insumos |
-| Rising Today | Tablero personal con reloj, clima, agenda, tareas, correo y notas |
+| [Rising Welcome](https://github.com/RisingOS-Linux/rising-welcome) | Asistente de bienvenida, distingue modo live de sistema instalado |
+| [Rising IA](https://github.com/RisingOS-Linux/rising-ia) | Instalador y lanzador de IA local |
+| [Rising Update](https://github.com/RisingOS-Linux/rising-update) | Actualizador con icono en la bandeja del sistema |
+| [RisingBiz](https://github.com/RisingOS-Linux/risingbiz) | Gestión de negocio: clientes, productos, ventas e insumos |
+| [Rising Today](https://github.com/RisingOS-Linux/rising-today) | Tablero personal con reloj, clima, agenda, tareas, correo y notas |
 
-Las tres primeras son aplicaciones GTK4 en Python, empaquetadas como `.deb`.
+Rising Welcome, Rising IA, Rising Update y Rising Today son aplicaciones GTK4 en Python; RisingBiz es una aplicación web en PHP. Todas se publican bajo GPL-3.0-or-later.
 
 ## Repositorio APT
 
@@ -116,7 +120,7 @@ Si encontrás un error en RisingOS o en alguna de las aplicaciones, abrí un *is
 
 ## English summary
 
-**risingos-build** is the build system for **RisingOS**, a Debian 13 (Trixie)-based Linux distribution made by [Rising Arrow](https://rising-arrow.com). It holds the `live-build` configuration, per-flavor package lists and hooks, the RisingOS APT repository and the source code of the in-house applications (Rising Welcome, Rising IA, Rising Update, RisingBiz and Rising Today).
+**risingos-build** is the build system for **RisingOS**, a Debian 13 (Trixie)-based Linux distribution made by [Rising Arrow](https://rising-arrow.com). It holds the `live-build` configuration, per-flavor package lists and hooks, the RisingOS APT repository and, as Git submodules, the in-house applications (Rising Welcome, Rising IA, Rising Update, RisingBiz and Rising Today), each with its own repository.
 
 **Requirements:** a Debian 13 host with `sudo`, plus `git live-build debootstrap xorriso squashfs-tools`.
 
