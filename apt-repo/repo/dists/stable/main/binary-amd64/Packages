@@ -1,14 +1,14 @@
 Package: rising-ia
-Version: 1.2.2
+Version: 1.2.3
 Architecture: all
 Maintainer: Francisco Galaso <franciscogalaso@rising-arrow.com>
 Installed-Size: 74
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, polkitd, pkexec, curl
-Filename: pool/main/rising-ia_1.2.2_all.deb
-Size: 24992
-MD5sum: bb6efdf630f870c74dd4f17e584a734e
-SHA1: c47c643ebad9760b28a0b1420e2659ef0cd183df
-SHA256: b50adc96b63b75e2662301ce3fa4fe12483b79ecd59e7ae2c60427b8e7d7ec49
+Filename: pool/main/rising-ia_1.2.3_all.deb
+Size: 25164
+MD5sum: fe4a5f92f005ba15a75574bc3941490c
+SHA1: b695f9369f07c8d07b4fe5b8ed95cd2b0ce0a02a
+SHA256: c0895d5362bb69ef090980be0efad5d6e2be3ab9fc6557c303cf9db559bafc4a
 Section: utils
 Priority: optional
 Homepage: https://github.com/RisingOS-Linux/rising-ia
@@ -21,17 +21,17 @@ Description: Instalador de IA local para RisingOS
  mostrando el progreso en tiempo real y lanzando Open WebUI al finalizar.
 
 Package: rising-update
-Version: 1.2.0
+Version: 1.2.1
 Architecture: all
 Maintainer: Francisco Galaso <franciscogalaso@rising-arrow.com>
-Installed-Size: 54
+Installed-Size: 55
 Depends: python3, python3-gi, gir1.2-gtk-4.0, polkitd, pkexec, apt
 Recommends: flatpak
-Filename: pool/main/rising-update_1.2.0_all.deb
-Size: 12684
-MD5sum: 894a5aeff2f79f6c1d1ddc963a3ab93a
-SHA1: 0ddfb6d292a47f2feb5675d225ac31a55003600f
-SHA256: 74e1944fd5284d73b510e00c14808e069613a583bcf16c83085529515181e084
+Filename: pool/main/rising-update_1.2.1_all.deb
+Size: 13120
+MD5sum: 74391cdf66b0ac092bf4f9dd64cc0aa6
+SHA1: befcf949285a4f7ce865f86ab4597978feeb1490
+SHA256: 00f2744fbfe7a9d0bc7ab639efe81c4601237ef52a09a38cbd7ab9b2ab388516
 Section: admin
 Priority: optional
 Description: Notificador y actualizador de sistema para RisingOS
@@ -42,16 +42,16 @@ Description: Notificador y actualizador de sistema para RisingOS
  ventana simple, con un solo click y confirmación de contraseña.
 
 Package: rising-welcome
-Version: 1.1.3
+Version: 1.1.4
 Architecture: all
 Maintainer: Francisco Galaso <franciscogalaso@rising-arrow.com>
 Installed-Size: 3683
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, polkitd, pkexec
-Filename: pool/main/rising-welcome_1.1.3_all.deb
-Size: 3667504
-MD5sum: 6bd0de2c0496eb6a625f362b225e5b6d
-SHA1: 85115fde2540c47388e564738e92b62320e6c2ef
-SHA256: 34208ca792782d1a46961ec6dec9d0833658680607a1c2443c10cc3876a46b4b
+Filename: pool/main/rising-welcome_1.1.4_all.deb
+Size: 3667700
+MD5sum: 49ea37c2a76e91940cb9cf13adca1363
+SHA1: e38fed097f82884f3e7c8ab907a1369a5ed38d74
+SHA256: 32e9b3c3f530399352c3864d5380e6cb5c3e5695524d01a67b0db0946af9578a
 Section: utils
 Priority: optional
 Homepage: https://github.com/RisingOS-Linux/rising-welcome
