@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # build-deb.sh — Empaqueta RisingBiz como .deb instalable
 # Correr desde la raíz del proyecto:
-#   ~/Mis_Desarrollos/Rising_Arrow/RisingOS/risingos-build/risingbiz
+# bash deb-support/build-deb.sh
 set -euo pipefail
 
 # Fijo el umask acá (no confiar en el del shell de cada máquina/usuario):
