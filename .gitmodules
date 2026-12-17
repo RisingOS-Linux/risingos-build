@@ -10,3 +10,6 @@
 [submodule "rising-update"]
 	path = rising-update
 	url = https://github.com/RisingOS-Linux/rising-update.git
+[submodule "risingbiz"]
+	path = risingbiz
+	url = https://github.com/RisingOS-Linux/risingbiz.git
