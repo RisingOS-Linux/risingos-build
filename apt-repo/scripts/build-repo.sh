@@ -32,7 +32,7 @@ warn() { echo -e "${ORANGE}[WARN]${NC} $1"; }
 err()  { echo -e "${RED}[ERROR]${NC} $1"; exit 1; }
 
 # ── Verificar dependencias ────────────────────────────────────────────────────
-for cmd in dpkg-scanpackages apt-ftparchive gpg gzip; do
+for cmd in dpkg-scanpackages apt-ftparchive gpg gzip dpkg-scansources; do
     command -v "$cmd" >/dev/null 2>&1 || err "Falta: $cmd — instalá dpkg-dev apt-utils gnupg"
 done
 
@@ -63,6 +63,12 @@ cd "$REPO_DIR"
 dpkg-scanpackages --arch amd64 pool/main /dev/null > dists/stable/main/binary-amd64/Packages
 gzip -k -f dists/stable/main/binary-amd64/Packages
 log "Packages generado: $(wc -l < dists/stable/main/binary-amd64/Packages) líneas"
+
+# ── Generar índice Sources (fuentes de paquetes modificados) ──────────────────
+log "Generando índice Sources..."
+mkdir -p dists/stable/main/source
+dpkg-scansources pool/main > dists/stable/main/source/Sources
+gzip -k -f dists/stable/main/source/Sources
 
 # ── Generar Release ───────────────────────────────────────────────────────────
 log "Generando Release..."

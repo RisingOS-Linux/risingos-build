@@ -4,40 +4,48 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Thu, 17 Dec 2026 20:58:37 +0000
+Date: Sat, 26 Dec 2026 14:10:46 +0000
 Description: Repositorio oficial de RisingOS - Rising Arrow
 Label: RisingOS
 Origin: RisingOS
 Suite: stable
 MD5Sum:
- 7da03e73878ab7dc65c3b7feb2188e0e              200 Release
- efd5f9cfcf5cc4a314a4a1178f0f2c82             4746 main/binary-amd64/Packages
- 69b126d5aea359222d772ddab26d6e0c             2146 main/binary-amd64/Packages.gz
+ fff8e9b42b33a8b9dce6639d3073c0c8              200 Release
+ a198b1f90fea4c594adacf8b1c736319             8180 main/binary-amd64/Packages
+ d51739bcff2788fae163c91856cf0c6a             3307 main/binary-amd64/Packages.gz
+ b9f1a3a0930397220d5fe20494ca79b5             2109 main/source/Sources
+ 9e193c15838d9ff2467bee9991e5957c             1035 main/source/Sources.gz
 SHA1:
- b5ea57e50c11b2aee3f7e89e035bf3e418b04438              200 Release
- 5da1f90d848fdde194ca7f6ee199e47f520dc548             4746 main/binary-amd64/Packages
- e9e00f79648ef11fbabb5426245822c570caa7d9             2146 main/binary-amd64/Packages.gz
+ 762795289b4d292783670a53181c288f715a18fd              200 Release
+ 5467d12bce110e42afbed1b5cee75589437614bb             8180 main/binary-amd64/Packages
+ 2882a94fea0c37b3d680de8912a6d1146f659982             3307 main/binary-amd64/Packages.gz
+ f3ea4ec381053cacc968d0f9d406006f233e6d01             2109 main/source/Sources
+ fcdbeb70dec6400b4ccf6309536ebc5fa86ce6f5             1035 main/source/Sources.gz
 SHA256:
- a1e5ac11aa249fd06bc03a192b3f3f005353c0a7dabd50aaad85d072115ab987              200 Release
- 3e6477d33b5c4a6bafeca056f0a5c6251e5c403ae98b174b14b532a633c2550c             4746 main/binary-amd64/Packages
- 1bebe111cd13c6ea447a10a355a9bcfbc8d07bba10f96bf2ef76087ea2278598             2146 main/binary-amd64/Packages.gz
+ 5b5d1c2202f9ad33cc28e5fe8b7851e09b126ad02b7610e4b655b6f1b7349bb7              200 Release
+ b0c9761959c4631ed0c624a85dd883ae3c86341389a1ef886d5449a8e1156476             8180 main/binary-amd64/Packages
+ d440197369934945710becfc42bf32d8d1618659532275844d706f3d08938516             3307 main/binary-amd64/Packages.gz
+ d0027df94831c86f3aa5fb8ff05c0c0a3f6db5f65fdce272cd87cbee2e97c920             2109 main/source/Sources
+ 196f2c5cf10b932df3bdbcc4ec241712dc56cce8bc3dd1aee2f6705ade3a227a             1035 main/source/Sources.gz
 SHA512:
- 38cc7f9f8b48654b9c704a6b008772a893b0d70d4cdf576724fbc26012ebbf42ea7e91ef4b674e15cfb345855531afd8cd0c66fd4c8347ef8c70b055b0a9eb11              200 Release
- 45558176bce834b9efff924ff0506c33855865ef36ea202058367727693ba901cb235a44e060d6d787151ae5de3c9965e71199b68305a96893d316abf24dc7f0             4746 main/binary-amd64/Packages
- baee4d1f1169fbe4786e23c0069045c3a04fd06ba0e5629784ee56def5290bd57651de23e5bf1bc3c95c838ea9d3ba887fa588d7faf60b83922559da356d2cfe             2146 main/binary-amd64/Packages.gz
+ aed809b71fb1eb8f08211891fcd27dfd0d7aef411f9fa5862dd2859a84ddd82d0cbfe55c95187c99e6e67ca27a652b945ca0684b5f493d43817f7fbecec3c4cf              200 Release
+ aa35341251bffad4af0b96802c5970eb4580134990b86cf90077d121f7ab79288128c5ecf03a4873d3a171bc1cda7173f0e6e3703aefc994cd34450d67d8c9dc             8180 main/binary-amd64/Packages
+ bc70642a740bc268e9a133c315a5137e7c58debd60b64c7d1d72212047b0788766f1d8fcfd409abcc946db90c3479d43c8949b9815ac904015ca52e5626ab6f1             3307 main/binary-amd64/Packages.gz
+ a4a7dc5ba8600846cb3377dd22f83557224acf7954907407f27336628fe71286e44041dcbd5e5f667f837cf021105c9303ccf3f8e7c4ee5e1784db52a36844c5             2109 main/source/Sources
+ e8d1e080f4efffa0b90944e65bcad6fbd12970c6e6319f3b4fe5b040f20502944d04c8ec9bcb03f0ef6d67853600cb16197a131ea05811ab4653d8436be12eab             1035 main/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEDWN1RNiKkA2TpEXSXo1CqJX1lD0FAmskTQUACgkQXo1CqJX1
-lD16YxAAiZNYwbapQCzuUmbeJCkepRC8XE+2DUqFlIOnU2rjMse2ePh79FfXdejy
-LDRdmxA9jALjoJvCGwxavnQDZP+oUMvWiBMSxwOGNPnrBgyxEA83lKdnPjMdMN7p
-ZPRrJJIoFtRPjLoCJJDoxzrtfL739uyaTG8tgsR8QMCZmTOZcMbam0NDTS/y4EuC
-WR2dwBqNvOWwbJ+r8MoDNtLt+3716Xu7DYVVOW9nNb8uh7IOLu+rzUJ9N+lFJDTS
-CzEgFlCRJn4VRW5hJ1BPVN3802PEIOt/+M9HkulhgKFBIVNteOL8KKOr4H6A2ckg
-DS4E9vPlKMfCf6zJCyEKmaBs9+X8NP6mQ6LlFA70cTtkgVdzP61oKCiNJAwpfbK/
-CcHd0z5yEsobfF/XJ6n1ECligfXVFhN/soHbwLzu1j4NoGEuvUcenWrGiYYsw7ld
-Pynqb6/J1s9OQQIWvB/jPZz2SUOtVuH4jpsbI19HaOC4dvA7AEe+hFH7bafZJ388
-Z6xFBrQ7DMXozgTiDRrZtDX2N8k5vcXU4ntveHVCB2QJ+xycQ1M5XqdcdfAHu2Xf
-HvP3S3J3XEmuuA+Y44k+UvF39bEZOI+vuEOcdhZO5o/IX5E0GShuk53ONbFKhyqA
-IVwS85C+jEhyRZsT7eUu+PSD0rr4XA8MqcYoeMUyIwezFI/L0TU=
-=F8Bg
+iQIzBAEBCgAdFiEEDWN1RNiKkA2TpEXSXo1CqJX1lD0FAmsvyvAACgkQXo1CqJX1
+lD18+BAAqkeR875D/HHurdJZH2LncHy/E5L8oNKqgYRZ6KeuBFL3MSSTt/PJhL5Q
+tGkKYGnMbFZb4XfMxKMj1GIL3kiLcAkJdYkEKg7q0F/qGQ3WNxC2E72Wic0i9BqR
+H3GA/hqRzmyqlzA3/Y5G+iXByBSQxxkVGHmlZ6g2J6mqd7uL+hk5FNV9Da7qUN9e
+nJLRpMmCJzwpfeSq0CKlP5CcYagceWtghuz7SgKc29qLODneb6UwOOwVhuqOJv/8
+QJV/+rIIOYExJLKIMNlxHEy509DXbDpkKLY+ZuKxevwpSjfCJ0XQBr7zMPEaDDJ9
+qF4MS36TXmF/lJ+P0TwvzHCPYc6PAE9Q/WtmZEsM8ufYs42DxmEykrREdaPP/DZE
+4kJYzKV4Wba/4uJ696AaGAgXEAc6PhXRE8qn74Konn48IRaWgt6qKcrPB3bvyCd8
+Y3rLY/S4u7/tFbb5QJhddpo8HTSchbuBqevUxV5XCAH8LFdA++85SvmGEjRTvRZR
+xIS9kgRPThd8gNaG5ia/mO75I46E3V9jDoeWgzEIMv2R0FHeLnB1MJrTQJOBNgQx
+SDNXXEK4u0H1RGWm7957p2IgRT+P/meVIcmEamJNaFycUUuOD+CnRFBwtXidCx9C
+8frY9aRELDzb+sGtKSVoOi9dx3q9jiTbPsxx6OS0EX/3yQeO7W8=
+=5Ips
 -----END PGP SIGNATURE-----

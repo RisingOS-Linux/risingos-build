@@ -1,3 +1,82 @@
+Package: gnome-keyring
+Version: 48.0-1+deb13r1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 4352
+Depends: default-dbus-session-bus | dbus-session-bus, gcr (>= 3.4), p11-kit (>= 0.16), pinentry-gnome3, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), libc6 (>= 2.38), libgck-1-0 (>= 3.3.90), libgcr-base-3-1 (>= 3.28.0), libgcrypt20 (>= 1.11.0), libglib2.0-0t64 (>= 2.80.0), libsystemd0
+Recommends: gnome-keyring-pkcs11, libpam-gnome-keyring
+Filename: pool/main/gnome-keyring_48.0-1+deb13r1_amd64.deb
+Size: 711568
+MD5sum: e76462f1a9b3c0f097a379f4923692cd
+SHA1: 2f822c4c6bcd533f814b350d076f06505525eaa6
+SHA256: 351ed51016e6df0f9c047ad6fd73a0e3ce2db54733f5fa44e976e522b17c5732
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://wiki.gnome.org/GnomeKeyring
+Description: GNOME keyring services (daemon and tools)
+ gnome-keyring is a daemon in the session, similar to ssh-agent,
+ and other applications can use it to store passwords and other
+ sensitive information.
+ .
+ The program can manage several keyrings, each with its own master
+ password, and there is also a session keyring which is never stored to
+ disk, but forgotten when the session ends.
+
+Package: gnome-keyring-pkcs11
+Source: gnome-keyring
+Version: 48.0-1+deb13r1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 113
+Depends: libc6 (>= 2.28), libglib2.0-0t64 (>= 2.80)
+Filename: pool/main/gnome-keyring-pkcs11_48.0-1+deb13r1_amd64.deb
+Size: 28160
+MD5sum: 69e27db4d25c0f0c5b8e003920cb6c37
+SHA1: 4dc40df47784ca44f0b5748e473c5715f9018a02
+SHA256: e2a9248e135f11e468f518f0b923b6cba37d59afce7efab4606a9f0e156289a3
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://wiki.gnome.org/GnomeKeyring
+Description: GNOME keyring module for the PKCS#11 module loading library
+ gnome-keyring is a daemon in the session, similar to ssh-agent,
+ and other applications can use it to store passwords and other
+ sensitive information.
+ .
+ This package contains a PKCS#11 module that will allow using the GNOME
+ keyring as a certificate database.
+
+Package: libpam-gnome-keyring
+Source: gnome-keyring
+Version: 48.0-1+deb13r1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 58
+Depends: libpam-runtime (>= 1.0.1-6), libc6 (>= 2.33), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~)
+Recommends: gnome-keyring
+Filename: pool/main/libpam-gnome-keyring_48.0-1+deb13r1_amd64.deb
+Size: 18432
+MD5sum: 3df0f36d7d33f82ec9bbf63e1b05d008
+SHA1: 065f29c1685f2eac50a70fb08a93d82101449d76
+SHA256: 6f24a5e7087ca206ddf6cc7ef889de936770739531c206f8c7f3bd23e058591b
+Section: admin
+Priority: optional
+Multi-Arch: same
+Homepage: https://wiki.gnome.org/GnomeKeyring
+Description: PAM module to unlock the GNOME keyring upon login
+ gnome-keyring is a daemon in the session, similar to ssh-agent,
+ and other applications can use it to store passwords and other
+ sensitive information.
+ .
+ This package contains a PAM module that will automatically unlock the
+ keyrings using your login password, making gnome-keyring usage
+ transparent without losing its security benefits.
+ .
+ When installed, this module will automatically be used by GDM and
+ gnome-screensaver to unlock your keyrings when logging in and when
+ unlocking the screen saver.
+
 Package: rising-ia
 Version: 1.2.3
 Architecture: all
