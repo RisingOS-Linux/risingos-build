@@ -1,32 +1,32 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Sat, 26 Dec 2026 14:10:46 +0000
+Date: Sat, 02 Jan 2027 14:08:02 +0000
 Description: Repositorio oficial de RisingOS - Rising Arrow
 Label: RisingOS
 Origin: RisingOS
 Suite: stable
 MD5Sum:
- fff8e9b42b33a8b9dce6639d3073c0c8              200 Release
- a198b1f90fea4c594adacf8b1c736319             8180 main/binary-amd64/Packages
- d51739bcff2788fae163c91856cf0c6a             3307 main/binary-amd64/Packages.gz
+ 5e319bdf3bd3731f442937744745fe33              200 Release
+ 2ea55f4ec0e70a91cc1d878844371d35             8180 main/binary-amd64/Packages
+ 9403c2943f1f18965e743afe065423e9             3304 main/binary-amd64/Packages.gz
  b9f1a3a0930397220d5fe20494ca79b5             2109 main/source/Sources
- 9e193c15838d9ff2467bee9991e5957c             1035 main/source/Sources.gz
+ 6493e96bb6b9d8bd5fe2fec2ac417622             1035 main/source/Sources.gz
 SHA1:
- 762795289b4d292783670a53181c288f715a18fd              200 Release
- 5467d12bce110e42afbed1b5cee75589437614bb             8180 main/binary-amd64/Packages
- 2882a94fea0c37b3d680de8912a6d1146f659982             3307 main/binary-amd64/Packages.gz
+ a12c8948e52097be43b50eb31a3880ebc846f840              200 Release
+ 4dddd8e73bf0d23d805b959635399003379fe811             8180 main/binary-amd64/Packages
+ e8506af0d867625ff1831c7a202e76186b8764b4             3304 main/binary-amd64/Packages.gz
  f3ea4ec381053cacc968d0f9d406006f233e6d01             2109 main/source/Sources
- fcdbeb70dec6400b4ccf6309536ebc5fa86ce6f5             1035 main/source/Sources.gz
+ 8e9a091e4a06702a6095d57b8ef4a250c4b1fed2             1035 main/source/Sources.gz
 SHA256:
- 5b5d1c2202f9ad33cc28e5fe8b7851e09b126ad02b7610e4b655b6f1b7349bb7              200 Release
- b0c9761959c4631ed0c624a85dd883ae3c86341389a1ef886d5449a8e1156476             8180 main/binary-amd64/Packages
- d440197369934945710becfc42bf32d8d1618659532275844d706f3d08938516             3307 main/binary-amd64/Packages.gz
+ e793cc04d523331403d1e3c35480eaef765e52cd299092d45329ba47d2f0f37a              200 Release
+ 17a0d53c9cffc48f0e53d6e4d4a9ad941214739a6788337bbb3da9391f6e722d             8180 main/binary-amd64/Packages
+ 113589fe1dd7793f4eaf06003351909a5deec892f19604af766fa9a266a6208a             3304 main/binary-amd64/Packages.gz
  d0027df94831c86f3aa5fb8ff05c0c0a3f6db5f65fdce272cd87cbee2e97c920             2109 main/source/Sources
- 196f2c5cf10b932df3bdbcc4ec241712dc56cce8bc3dd1aee2f6705ade3a227a             1035 main/source/Sources.gz
+ 7fa984dcb30f00f520680128382857501df709c525d6138765fb9c4241260e81             1035 main/source/Sources.gz
 SHA512:
- aed809b71fb1eb8f08211891fcd27dfd0d7aef411f9fa5862dd2859a84ddd82d0cbfe55c95187c99e6e67ca27a652b945ca0684b5f493d43817f7fbecec3c4cf              200 Release
- aa35341251bffad4af0b96802c5970eb4580134990b86cf90077d121f7ab79288128c5ecf03a4873d3a171bc1cda7173f0e6e3703aefc994cd34450d67d8c9dc             8180 main/binary-amd64/Packages
- bc70642a740bc268e9a133c315a5137e7c58debd60b64c7d1d72212047b0788766f1d8fcfd409abcc946db90c3479d43c8949b9815ac904015ca52e5626ab6f1             3307 main/binary-amd64/Packages.gz
+ 8c075022cbed542cd6503000860308913430278d6410e66ef9bb41d289355019202a0d71d34a422ff23b9e90e6c3efe0fe6c4db0a010c41c6e00f2b500a43fb8              200 Release
+ 2b4a9c02be95095bbc846d62479144607f8f1096229ee8c171e74d2692f891c6f7569363353b2259cb126824d5448a1c6ef05f5d83b5feb5964c8401e6c3e0e3             8180 main/binary-amd64/Packages
+ 76164b03fb915ce7b2175adf189e82f03595e48e6b921e270f2a4269cc18956605e54970613e9fe562aeec01b3e378b10d1796f3248037b36748151d868c710f             3304 main/binary-amd64/Packages.gz
  a4a7dc5ba8600846cb3377dd22f83557224acf7954907407f27336628fe71286e44041dcbd5e5f667f837cf021105c9303ccf3f8e7c4ee5e1784db52a36844c5             2109 main/source/Sources
- e8d1e080f4efffa0b90944e65bcad6fbd12970c6e6319f3b4fe5b040f20502944d04c8ec9bcb03f0ef6d67853600cb16197a131ea05811ab4653d8436be12eab             1035 main/source/Sources.gz
+ 5dedc5166ad2768ed5daf6bc58f6254f8b4b9e3dd36e11142a3a75cb392ad86e72f18474e8e320823f0d4520d480b0f9a9aa261910adc6b4862f122ea1b25848             1035 main/source/Sources.gz

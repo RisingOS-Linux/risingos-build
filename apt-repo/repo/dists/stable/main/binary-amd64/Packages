@@ -140,15 +140,15 @@ Description: Asistente de bienvenida de RisingOS
  personalización, aplicaciones preinstaladas e integración con Rising IA.
 
 Package: risingbiz
-Version: 1.0.6
+Version: 1.0.7
 Architecture: all
 Maintainer: Francisco Galaso <franciscogalaso@rising-arrow.com>
 Depends: apache2, libapache2-mod-php, php-sqlite3, php-gd, php-curl, php-intl, php-mbstring, php-xml, php-zip, sqlite3
-Filename: pool/main/risingbiz_1.0.6_all.deb
-Size: 247116
-MD5sum: 5accb0222ba9c90988fd6b0279c9d0bb
-SHA1: 4c6fbe0e81a38e447cfa64496abd89ca30f7794e
-SHA256: 4e7dfd71454dde1ebf72135a821ac6f8e437981366b74de85c27f688ccba8645
+Filename: pool/main/risingbiz_1.0.7_all.deb
+Size: 250764
+MD5sum: aab1ffd29ccd592df6be8c307cf76090
+SHA1: ed9946202bc9e0a60daa6a495deaf14787fcaa3c
+SHA256: 52cf085cca35797149a37393e5bd7e4675c8a6a12d24c2f75524cd80f1b012ad
 Section: web
 Priority: optional
 Description: RisingBiz - gestión de clientes, productos, ventas e insumos
